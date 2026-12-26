@@ -97,7 +97,7 @@ The extensions that come with the shop are in the [catalog](https://f-commerce.i
 
 ## Licence
 
-[GNU GPL version 3](LICENSE.md). The pack is made by Fossasoft.
+[GNU GPL version 3](LICENSE.md). The pack is made by Fossasoft. The words of the text editor are from CKEditor. The notice about the legal guarantee is the official one of [Regulation (EU) 2025/1960](https://eur-lex.europa.eu/eli/reg_impl/2025/1960/oj), © European Union.
 
 ---
 
