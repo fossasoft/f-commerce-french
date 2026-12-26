@@ -1,0 +1,4803 @@
+{
+ "attribute_description": [
+  {
+   "set": {
+    "name": [
+     "Material",
+     "Matière"
+    ]
+   },
+   "where": {
+    "attribute_id": 1
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Dimensions",
+     "Dimensions"
+    ]
+   },
+   "where": {
+    "attribute_id": 2
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Contents",
+     "Contenu"
+    ]
+   },
+   "where": {
+    "attribute_id": 3
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Care",
+     "Entretien"
+    ]
+   },
+   "where": {
+    "attribute_id": 4
+   }
+  }
+ ],
+ "attribute_group_description": [
+  {
+   "set": {
+    "name": [
+     "Details",
+     "Détails"
+    ]
+   },
+   "where": {
+    "attribute_group_id": 1
+   }
+  }
+ ],
+ "banner_image": [
+  {
+   "set": {
+    "title": [
+     "The Fossa Box",
+     "Le coffret Fossa"
+    ]
+   },
+   "where": {
+    "banner_id": 7,
+    "image": "catalog/demo/banner-boxes.jpg"
+   }
+  },
+  {
+   "set": {
+    "title": [
+     "Fossa apparel",
+     "Vêtements Fossa"
+    ]
+   },
+   "where": {
+    "banner_id": 7,
+    "image": "catalog/demo/banner-apparel.jpg"
+   }
+  },
+  {
+   "set": {
+    "title": [
+     "Fossa accessories",
+     "Accessoires Fossa"
+    ]
+   },
+   "where": {
+    "banner_id": 6,
+    "image": "catalog/demo/banner-category.jpg"
+   }
+  }
+ ],
+ "category_description": [
+  {
+   "set": {
+    "description": [
+     "&lt;p&gt;Gift boxes packed with Fossasoft goods. Pick the small one for a treat, or the big one for the full set.&lt;/p&gt;",
+     "&lt;p&gt;Des coffrets cadeaux remplis d’articles Fossasoft. Le petit pour se faire plaisir, le grand pour toute la collection.&lt;/p&gt;"
+    ],
+    "meta_description": [
+     "Gift boxes packed with Fossasoft goods. Pick the small one for a treat, or the big one for the full set.",
+     "Des coffrets cadeaux remplis d’articles Fossasoft. Le petit pour se faire plaisir, le grand pour toute la collection."
+    ],
+    "meta_title": [
+     "Boxes",
+     "Coffrets"
+    ],
+    "name": [
+     "Boxes",
+     "Coffrets"
+    ]
+   },
+   "where": {
+    "category_id": 60
+   }
+  },
+  {
+   "set": {
+    "description": [
+     "&lt;p&gt;Shirts, hoodies and caps with the Fossasoft moon and fossa.&lt;/p&gt;",
+     "&lt;p&gt;T-shirts, sweats et casquettes avec la lune et le fossa de Fossasoft.&lt;/p&gt;"
+    ],
+    "meta_description": [
+     "Shirts, hoodies and caps with the Fossasoft moon and fossa.",
+     "T-shirts, sweats et casquettes avec la lune et le fossa de Fossasoft."
+    ],
+    "meta_title": [
+     "Apparel",
+     "Vêtements"
+    ],
+    "name": [
+     "Apparel",
+     "Vêtements"
+    ]
+   },
+   "where": {
+    "category_id": 61
+   }
+  },
+  {
+   "set": {
+    "description": [
+     "&lt;p&gt;Mugs, notebooks and stickers for your desk.&lt;/p&gt;",
+     "&lt;p&gt;Mugs, carnets et autocollants pour votre bureau.&lt;/p&gt;"
+    ],
+    "meta_description": [
+     "Mugs, notebooks and stickers for your desk.",
+     "Mugs, carnets et autocollants pour votre bureau."
+    ],
+    "meta_title": [
+     "Accessories",
+     "Accessoires"
+    ],
+    "name": [
+     "Accessories",
+     "Accessoires"
+    ]
+   },
+   "where": {
+    "category_id": 62
+   }
+  }
+ ],
+ "country_description": [
+  {
+   "set": {
+    "name": [
+     "Albania",
+     "Albanie"
+    ]
+   },
+   "where": {
+    "country_id": "2"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Algeria",
+     "Algérie"
+    ]
+   },
+   "where": {
+    "country_id": "3"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "American Samoa",
+     "Samoa américaines"
+    ]
+   },
+   "where": {
+    "country_id": "4"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Andorra",
+     "Andorre"
+    ]
+   },
+   "where": {
+    "country_id": "5"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Anguilla",
+     "Anguilla"
+    ]
+   },
+   "where": {
+    "country_id": "7"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Antarctica",
+     "Antarctique"
+    ]
+   },
+   "where": {
+    "country_id": "8"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Antigua and Barbuda",
+     "Antigua-et-Barbuda"
+    ]
+   },
+   "where": {
+    "country_id": "9"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Argentina",
+     "Argentine"
+    ]
+   },
+   "where": {
+    "country_id": "10"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Armenia",
+     "Arménie"
+    ]
+   },
+   "where": {
+    "country_id": "11"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Australia",
+     "Australie"
+    ]
+   },
+   "where": {
+    "country_id": "13"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Austria",
+     "Autriche"
+    ]
+   },
+   "where": {
+    "country_id": "14"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Azerbaijan",
+     "Azerbaïdjan"
+    ]
+   },
+   "where": {
+    "country_id": "15"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "The Bahamas",
+     "Bahamas"
+    ]
+   },
+   "where": {
+    "country_id": "16"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Bahrain",
+     "Bahreïn"
+    ]
+   },
+   "where": {
+    "country_id": "17"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Barbados",
+     "Barbade"
+    ]
+   },
+   "where": {
+    "country_id": "19"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Belarus",
+     "Biélorussie"
+    ]
+   },
+   "where": {
+    "country_id": "20"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Belgium",
+     "Belgique"
+    ]
+   },
+   "where": {
+    "country_id": "21"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Benin",
+     "Bénin"
+    ]
+   },
+   "where": {
+    "country_id": "23"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Bermuda",
+     "Bermudes"
+    ]
+   },
+   "where": {
+    "country_id": "24"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Bhutan",
+     "Bhoutan"
+    ]
+   },
+   "where": {
+    "country_id": "25"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Bolivia",
+     "Bolivie"
+    ]
+   },
+   "where": {
+    "country_id": "26"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Bosnia and Herzegovina",
+     "Bosnie-Herzégovine"
+    ]
+   },
+   "where": {
+    "country_id": "27"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Bouvet Island",
+     "Île Bouvet"
+    ]
+   },
+   "where": {
+    "country_id": "29"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Brazil",
+     "Brésil"
+    ]
+   },
+   "where": {
+    "country_id": "30"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "British Indian Ocean Territory",
+     "Territoire britannique de l’océan Indien"
+    ]
+   },
+   "where": {
+    "country_id": "31"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Bulgaria",
+     "Bulgarie"
+    ]
+   },
+   "where": {
+    "country_id": "33"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Cambodia",
+     "Cambodge"
+    ]
+   },
+   "where": {
+    "country_id": "36"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Cameroon",
+     "Cameroun"
+    ]
+   },
+   "where": {
+    "country_id": "37"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Cape Verde",
+     "Cap-Vert"
+    ]
+   },
+   "where": {
+    "country_id": "39"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Cayman Islands",
+     "Îles Caïmans"
+    ]
+   },
+   "where": {
+    "country_id": "40"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Central African Republic",
+     "République centrafricaine"
+    ]
+   },
+   "where": {
+    "country_id": "41"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Chad",
+     "Tchad"
+    ]
+   },
+   "where": {
+    "country_id": "42"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Chile",
+     "Chili"
+    ]
+   },
+   "where": {
+    "country_id": "43"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "China",
+     "Chine"
+    ]
+   },
+   "where": {
+    "country_id": "44"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Christmas Island",
+     "Île Christmas"
+    ]
+   },
+   "where": {
+    "country_id": "45"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Cocos (Keeling) Islands",
+     "Îles Cocos"
+    ]
+   },
+   "where": {
+    "country_id": "46"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Colombia",
+     "Colombie"
+    ]
+   },
+   "where": {
+    "country_id": "47"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Comoros",
+     "Comores"
+    ]
+   },
+   "where": {
+    "country_id": "48"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Cook Islands",
+     "Îles Cook"
+    ]
+   },
+   "where": {
+    "country_id": "50"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Cote D'Ivoire",
+     "Côte d’Ivoire"
+    ]
+   },
+   "where": {
+    "country_id": "52"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Croatia",
+     "Croatie"
+    ]
+   },
+   "where": {
+    "country_id": "53"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Cyprus",
+     "Chypre"
+    ]
+   },
+   "where": {
+    "country_id": "55"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Czech Republic",
+     "République tchèque"
+    ]
+   },
+   "where": {
+    "country_id": "56"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Denmark",
+     "Danemark"
+    ]
+   },
+   "where": {
+    "country_id": "57"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Dominica",
+     "Dominique"
+    ]
+   },
+   "where": {
+    "country_id": "59"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Dominican Republic",
+     "République dominicaine"
+    ]
+   },
+   "where": {
+    "country_id": "60"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Timor-Leste",
+     "Timor oriental"
+    ]
+   },
+   "where": {
+    "country_id": "61"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Ecuador",
+     "Équateur"
+    ]
+   },
+   "where": {
+    "country_id": "62"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Egypt",
+     "Égypte"
+    ]
+   },
+   "where": {
+    "country_id": "63"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "El Salvador",
+     "Salvador"
+    ]
+   },
+   "where": {
+    "country_id": "64"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Equatorial Guinea",
+     "Guinée équatoriale"
+    ]
+   },
+   "where": {
+    "country_id": "65"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Eritrea",
+     "Érythrée"
+    ]
+   },
+   "where": {
+    "country_id": "66"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Estonia",
+     "Estonie"
+    ]
+   },
+   "where": {
+    "country_id": "67"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Ethiopia",
+     "Éthiopie"
+    ]
+   },
+   "where": {
+    "country_id": "68"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Falkland Islands (Malvinas)",
+     "Îles Malouines"
+    ]
+   },
+   "where": {
+    "country_id": "69"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Faroe Islands",
+     "Îles Féroé"
+    ]
+   },
+   "where": {
+    "country_id": "70"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Fiji",
+     "Fidji"
+    ]
+   },
+   "where": {
+    "country_id": "71"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Finland",
+     "Finlande"
+    ]
+   },
+   "where": {
+    "country_id": "72"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "France, Metropolitan",
+     "France"
+    ]
+   },
+   "where": {
+    "country_id": "74"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "French Guiana",
+     "Guyane"
+    ]
+   },
+   "where": {
+    "country_id": "75"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "French Polynesia",
+     "Polynésie française"
+    ]
+   },
+   "where": {
+    "country_id": "76"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "French Southern Territories",
+     "Terres australes et antarctiques françaises"
+    ]
+   },
+   "where": {
+    "country_id": "77"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "The Gambia",
+     "Gambie"
+    ]
+   },
+   "where": {
+    "country_id": "79"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Georgia",
+     "Géorgie"
+    ]
+   },
+   "where": {
+    "country_id": "80"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Germany",
+     "Allemagne"
+    ]
+   },
+   "where": {
+    "country_id": "81"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Greece",
+     "Grèce"
+    ]
+   },
+   "where": {
+    "country_id": "84"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Greenland",
+     "Groenland"
+    ]
+   },
+   "where": {
+    "country_id": "85"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Grenada",
+     "Grenade"
+    ]
+   },
+   "where": {
+    "country_id": "86"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Guinea",
+     "Guinée"
+    ]
+   },
+   "where": {
+    "country_id": "90"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Guinea-Bissau",
+     "Guinée-Bissau"
+    ]
+   },
+   "where": {
+    "country_id": "91"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Haiti",
+     "Haïti"
+    ]
+   },
+   "where": {
+    "country_id": "93"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Heard and Mc Donald Islands",
+     "Îles Heard-et-MacDonald"
+    ]
+   },
+   "where": {
+    "country_id": "94"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Hungary",
+     "Hongrie"
+    ]
+   },
+   "where": {
+    "country_id": "97"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Iceland",
+     "Islande"
+    ]
+   },
+   "where": {
+    "country_id": "98"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "India",
+     "Inde"
+    ]
+   },
+   "where": {
+    "country_id": "99"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Indonesia",
+     "Indonésie"
+    ]
+   },
+   "where": {
+    "country_id": "100"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Iran (Islamic Republic of)",
+     "Iran"
+    ]
+   },
+   "where": {
+    "country_id": "101"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Iraq",
+     "Irak"
+    ]
+   },
+   "where": {
+    "country_id": "102"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Ireland",
+     "Irlande"
+    ]
+   },
+   "where": {
+    "country_id": "103"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Israel",
+     "Israël"
+    ]
+   },
+   "where": {
+    "country_id": "104"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Italy",
+     "Italie"
+    ]
+   },
+   "where": {
+    "country_id": "105"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Jamaica",
+     "Jamaïque"
+    ]
+   },
+   "where": {
+    "country_id": "106"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Japan",
+     "Japon"
+    ]
+   },
+   "where": {
+    "country_id": "107"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Jordan",
+     "Jordanie"
+    ]
+   },
+   "where": {
+    "country_id": "108"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "North Korea",
+     "Corée du Nord"
+    ]
+   },
+   "where": {
+    "country_id": "112"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "South Korea",
+     "Corée du Sud"
+    ]
+   },
+   "where": {
+    "country_id": "113"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Kuwait",
+     "Koweït"
+    ]
+   },
+   "where": {
+    "country_id": "114"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Kyrgyzstan",
+     "Kirghizistan"
+    ]
+   },
+   "where": {
+    "country_id": "115"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Lao People's Democratic Republic (the)",
+     "Laos"
+    ]
+   },
+   "where": {
+    "country_id": "116"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Latvia",
+     "Lettonie"
+    ]
+   },
+   "where": {
+    "country_id": "117"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Lebanon",
+     "Liban"
+    ]
+   },
+   "where": {
+    "country_id": "118"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Libya",
+     "Libye"
+    ]
+   },
+   "where": {
+    "country_id": "121"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Lithuania",
+     "Lituanie"
+    ]
+   },
+   "where": {
+    "country_id": "123"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Macau",
+     "Macao"
+    ]
+   },
+   "where": {
+    "country_id": "125"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "North Macedonia",
+     "Macédoine du Nord"
+    ]
+   },
+   "where": {
+    "country_id": "126"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Malaysia",
+     "Malaisie"
+    ]
+   },
+   "where": {
+    "country_id": "129"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Malta",
+     "Malte"
+    ]
+   },
+   "where": {
+    "country_id": "132"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Marshall Islands",
+     "Îles Marshall"
+    ]
+   },
+   "where": {
+    "country_id": "133"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Mauritania",
+     "Mauritanie"
+    ]
+   },
+   "where": {
+    "country_id": "135"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Mauritius",
+     "Maurice"
+    ]
+   },
+   "where": {
+    "country_id": "136"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Mexico",
+     "Mexique"
+    ]
+   },
+   "where": {
+    "country_id": "138"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Micronesia, Federated States of",
+     "Micronésie"
+    ]
+   },
+   "where": {
+    "country_id": "139"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Moldova, Republic of",
+     "Moldavie"
+    ]
+   },
+   "where": {
+    "country_id": "140"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Mongolia",
+     "Mongolie"
+    ]
+   },
+   "where": {
+    "country_id": "142"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Morocco",
+     "Maroc"
+    ]
+   },
+   "where": {
+    "country_id": "144"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Myanmar",
+     "Birmanie"
+    ]
+   },
+   "where": {
+    "country_id": "146"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Namibia",
+     "Namibie"
+    ]
+   },
+   "where": {
+    "country_id": "147"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Nepal",
+     "Népal"
+    ]
+   },
+   "where": {
+    "country_id": "149"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Netherlands",
+     "Pays-Bas"
+    ]
+   },
+   "where": {
+    "country_id": "150"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Netherlands Antilles",
+     "Antilles néerlandaises"
+    ]
+   },
+   "where": {
+    "country_id": "151"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "New Caledonia",
+     "Nouvelle-Calédonie"
+    ]
+   },
+   "where": {
+    "country_id": "152"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "New Zealand",
+     "Nouvelle-Zélande"
+    ]
+   },
+   "where": {
+    "country_id": "153"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Nigeria",
+     "Nigeria"
+    ]
+   },
+   "where": {
+    "country_id": "156"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Norfolk Island",
+     "Île Norfolk"
+    ]
+   },
+   "where": {
+    "country_id": "158"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Northern Mariana Islands",
+     "Îles Mariannes du Nord"
+    ]
+   },
+   "where": {
+    "country_id": "159"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Norway",
+     "Norvège"
+    ]
+   },
+   "where": {
+    "country_id": "160"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Palau",
+     "Palaos"
+    ]
+   },
+   "where": {
+    "country_id": "163"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Papua New Guinea",
+     "Papouasie-Nouvelle-Guinée"
+    ]
+   },
+   "where": {
+    "country_id": "165"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Peru",
+     "Pérou"
+    ]
+   },
+   "where": {
+    "country_id": "167"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Pitcairn",
+     "Îles Pitcairn"
+    ]
+   },
+   "where": {
+    "country_id": "169"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Poland",
+     "Pologne"
+    ]
+   },
+   "where": {
+    "country_id": "170"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Puerto Rico",
+     "Porto Rico"
+    ]
+   },
+   "where": {
+    "country_id": "172"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Reunion",
+     "Réunion"
+    ]
+   },
+   "where": {
+    "country_id": "174"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Romania",
+     "Roumanie"
+    ]
+   },
+   "where": {
+    "country_id": "175"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Russian Federation (the)",
+     "Russie"
+    ]
+   },
+   "where": {
+    "country_id": "176"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Saint Kitts and Nevis",
+     "Saint-Christophe-et-Niévès"
+    ]
+   },
+   "where": {
+    "country_id": "178"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Saint Lucia",
+     "Sainte-Lucie"
+    ]
+   },
+   "where": {
+    "country_id": "179"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Saint Vincent and the Grenadines",
+     "Saint-Vincent-et-les-Grenadines"
+    ]
+   },
+   "where": {
+    "country_id": "180"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "San Marino",
+     "Saint-Marin"
+    ]
+   },
+   "where": {
+    "country_id": "182"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Sao Tome and Principe",
+     "Sao Tomé-et-Principe"
+    ]
+   },
+   "where": {
+    "country_id": "183"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Saudi Arabia",
+     "Arabie saoudite"
+    ]
+   },
+   "where": {
+    "country_id": "184"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Senegal",
+     "Sénégal"
+    ]
+   },
+   "where": {
+    "country_id": "185"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Singapore",
+     "Singapour"
+    ]
+   },
+   "where": {
+    "country_id": "188"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Slovak Republic",
+     "Slovaquie"
+    ]
+   },
+   "where": {
+    "country_id": "189"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Slovenia",
+     "Slovénie"
+    ]
+   },
+   "where": {
+    "country_id": "190"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Solomon Islands",
+     "Îles Salomon"
+    ]
+   },
+   "where": {
+    "country_id": "191"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Somalia",
+     "Somalie"
+    ]
+   },
+   "where": {
+    "country_id": "192"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "South Africa",
+     "Afrique du Sud"
+    ]
+   },
+   "where": {
+    "country_id": "193"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "South Georgia &amp; South Sandwich Islands",
+     "Géorgie du Sud-et-les Îles Sandwich du Sud"
+    ]
+   },
+   "where": {
+    "country_id": "194"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Spain",
+     "Espagne"
+    ]
+   },
+   "where": {
+    "country_id": "195"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "St. Helena",
+     "Sainte-Hélène"
+    ]
+   },
+   "where": {
+    "country_id": "197"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "St. Pierre and Miquelon",
+     "Saint-Pierre-et-Miquelon"
+    ]
+   },
+   "where": {
+    "country_id": "198"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Sudan",
+     "Soudan"
+    ]
+   },
+   "where": {
+    "country_id": "199"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Svalbard and Jan Mayen Islands",
+     "Svalbard et Jan Mayen"
+    ]
+   },
+   "where": {
+    "country_id": "201"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Eswatini",
+     "Eswatini"
+    ]
+   },
+   "where": {
+    "country_id": "202"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Sweden",
+     "Suède"
+    ]
+   },
+   "where": {
+    "country_id": "203"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Switzerland",
+     "Suisse"
+    ]
+   },
+   "where": {
+    "country_id": "204"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Syrian Arab Republic",
+     "Syrie"
+    ]
+   },
+   "where": {
+    "country_id": "205"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Taiwan",
+     "Taïwan"
+    ]
+   },
+   "where": {
+    "country_id": "206"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Tajikistan",
+     "Tadjikistan"
+    ]
+   },
+   "where": {
+    "country_id": "207"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Tanzania, United Republic of",
+     "Tanzanie"
+    ]
+   },
+   "where": {
+    "country_id": "208"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Thailand",
+     "Thaïlande"
+    ]
+   },
+   "where": {
+    "country_id": "209"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Trinidad and Tobago",
+     "Trinité-et-Tobago"
+    ]
+   },
+   "where": {
+    "country_id": "213"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Tunisia",
+     "Tunisie"
+    ]
+   },
+   "where": {
+    "country_id": "214"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Republic of Türkiye",
+     "Turquie"
+    ]
+   },
+   "where": {
+    "country_id": "215"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Turkmenistan",
+     "Turkménistan"
+    ]
+   },
+   "where": {
+    "country_id": "216"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Turks and Caicos Islands",
+     "Îles Turques-et-Caïques"
+    ]
+   },
+   "where": {
+    "country_id": "217"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Uganda",
+     "Ouganda"
+    ]
+   },
+   "where": {
+    "country_id": "219"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "United Arab Emirates",
+     "Émirats arabes unis"
+    ]
+   },
+   "where": {
+    "country_id": "221"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "United Kingdom",
+     "Royaume-Uni"
+    ]
+   },
+   "where": {
+    "country_id": "222"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "United States",
+     "États-Unis"
+    ]
+   },
+   "where": {
+    "country_id": "223"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "United States Minor Outlying Islands",
+     "Îles mineures éloignées des États-Unis"
+    ]
+   },
+   "where": {
+    "country_id": "224"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Uzbekistan",
+     "Ouzbékistan"
+    ]
+   },
+   "where": {
+    "country_id": "226"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Vatican City State (Holy See)",
+     "Cité du Vatican"
+    ]
+   },
+   "where": {
+    "country_id": "228"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Viet Nam",
+     "Viêt Nam"
+    ]
+   },
+   "where": {
+    "country_id": "230"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Virgin Islands (British)",
+     "Îles Vierges britanniques"
+    ]
+   },
+   "where": {
+    "country_id": "231"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Virgin Islands (U.S.)",
+     "Îles Vierges des États-Unis"
+    ]
+   },
+   "where": {
+    "country_id": "232"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Wallis and Futuna Islands",
+     "Wallis-et-Futuna"
+    ]
+   },
+   "where": {
+    "country_id": "233"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Western Sahara",
+     "Sahara occidental"
+    ]
+   },
+   "where": {
+    "country_id": "234"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Yemen",
+     "Yémen"
+    ]
+   },
+   "where": {
+    "country_id": "235"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Democratic Republic of the Congo",
+     "République démocratique du Congo"
+    ]
+   },
+   "where": {
+    "country_id": "237"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Zambia",
+     "Zambie"
+    ]
+   },
+   "where": {
+    "country_id": "238"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Zimbabwe",
+     "Zimbabwe"
+    ]
+   },
+   "where": {
+    "country_id": "239"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Montenegro",
+     "Monténégro"
+    ]
+   },
+   "where": {
+    "country_id": "242"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Serbia",
+     "Serbie"
+    ]
+   },
+   "where": {
+    "country_id": "243"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Aaland Islands",
+     "Îles Åland"
+    ]
+   },
+   "where": {
+    "country_id": "244"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Bonaire, Sint Eustatius and Saba",
+     "Bonaire, Saint-Eustache et Saba"
+    ]
+   },
+   "where": {
+    "country_id": "245"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Curacao",
+     "Curaçao"
+    ]
+   },
+   "where": {
+    "country_id": "246"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Occupied Palestinian Territory",
+     "Territoire palestinien occupé"
+    ]
+   },
+   "where": {
+    "country_id": "247"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "South Sudan",
+     "Soudan du Sud"
+    ]
+   },
+   "where": {
+    "country_id": "248"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "St. Barthelemy",
+     "Saint-Barthélemy"
+    ]
+   },
+   "where": {
+    "country_id": "249"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "St. Martin (French part)",
+     "Saint-Martin (partie française)"
+    ]
+   },
+   "where": {
+    "country_id": "250"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Canary Islands",
+     "Îles Canaries"
+    ]
+   },
+   "where": {
+    "country_id": "251"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Ascension Island (British)",
+     "Île de l’Ascension"
+    ]
+   },
+   "where": {
+    "country_id": "252"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Kosovo, Republic of",
+     "Kosovo"
+    ]
+   },
+   "where": {
+    "country_id": "253"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Isle of Man",
+     "Île de Man"
+    ]
+   },
+   "where": {
+    "country_id": "254"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Tristan da Cunha",
+     "Tristan da Cunha"
+    ]
+   },
+   "where": {
+    "country_id": "255"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Guernsey",
+     "Guernesey"
+    ]
+   },
+   "where": {
+    "country_id": "256"
+   }
+  }
+ ],
+ "custom_field_description": [
+  {
+   "set": {
+    "name": [
+     "Select",
+     "Sélectionner"
+    ]
+   },
+   "where": {
+    "custom_field_id": "1"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Radio",
+     "Bouton Radio"
+    ]
+   },
+   "where": {
+    "custom_field_id": "2"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Checkbox",
+     "Case à Cocher"
+    ]
+   },
+   "where": {
+    "custom_field_id": "3"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Text",
+     "Texte"
+    ]
+   },
+   "where": {
+    "custom_field_id": "4"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Textarea",
+     "Zone de Texte"
+    ]
+   },
+   "where": {
+    "custom_field_id": "5"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "File",
+     "Fichier"
+    ]
+   },
+   "where": {
+    "custom_field_id": "6"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Time",
+     "Heure"
+    ]
+   },
+   "where": {
+    "custom_field_id": "8"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Date &amp; Time",
+     "Date &amp; Heure"
+    ]
+   },
+   "where": {
+    "custom_field_id": "9"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Checkbox",
+     "Case à Cocher"
+    ]
+   },
+   "where": {
+    "custom_field_id": "11"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Time",
+     "Heure"
+    ]
+   },
+   "where": {
+    "custom_field_id": "12"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Date &amp; Time",
+     "Date &amp; Heure"
+    ]
+   },
+   "where": {
+    "custom_field_id": "14"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "File",
+     "Fichier"
+    ]
+   },
+   "where": {
+    "custom_field_id": "15"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Radio",
+     "Bouton Radio"
+    ]
+   },
+   "where": {
+    "custom_field_id": "16"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Select",
+     "Sélectionner"
+    ]
+   },
+   "where": {
+    "custom_field_id": "17"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Text",
+     "Texte"
+    ]
+   },
+   "where": {
+    "custom_field_id": "18"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Textarea",
+     "Zone de Texte"
+    ]
+   },
+   "where": {
+    "custom_field_id": "19"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Checkbox",
+     "Case à Cocher"
+    ]
+   },
+   "where": {
+    "custom_field_id": "20"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Date &amp; Time",
+     "Date &amp; Heure"
+    ]
+   },
+   "where": {
+    "custom_field_id": "22"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "File",
+     "Fichier"
+    ]
+   },
+   "where": {
+    "custom_field_id": "23"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Radio",
+     "Bouton Radio"
+    ]
+   },
+   "where": {
+    "custom_field_id": "24"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Select",
+     "Sélectionner"
+    ]
+   },
+   "where": {
+    "custom_field_id": "25"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Text",
+     "Texte"
+    ]
+   },
+   "where": {
+    "custom_field_id": "26"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Textarea",
+     "Zone de Texte"
+    ]
+   },
+   "where": {
+    "custom_field_id": "27"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Time",
+     "Heure"
+    ]
+   },
+   "where": {
+    "custom_field_id": "28"
+   }
+  }
+ ],
+ "customer_group_description": [
+  {
+   "set": {
+    "description": [
+     "Default customer group",
+     "Groupe de clients par défaut"
+    ],
+    "name": [
+     "Default",
+     "Par Défaut"
+    ]
+   },
+   "where": {
+    "customer_group_id": "1"
+   }
+  },
+  {
+   "set": {
+    "description": [
+     "Retail customers",
+     "Clients au détail"
+    ],
+    "name": [
+     "Retail",
+     "Détail"
+    ]
+   },
+   "where": {
+    "customer_group_id": "2"
+   }
+  },
+  {
+   "set": {
+    "description": [
+     "Wholesale customers",
+     "Clients grossistes"
+    ],
+    "name": [
+     "Wholesale",
+     "Grossiste"
+    ]
+   },
+   "where": {
+    "customer_group_id": "3"
+   }
+  }
+ ],
+ "information_description": [
+  {
+   "set": {
+    "description": [
+     "&lt;p&gt;\r\n\tAbout Us&lt;/p&gt;\r\n",
+     "&lt;p&gt;\r\n\tÀ propos&lt;/p&gt;\r\n"
+    ],
+    "meta_title": [
+     "About Us",
+     "À propos"
+    ],
+    "title": [
+     "About Us",
+     "À propos"
+    ]
+   },
+   "where": {
+    "information_id": "1"
+   }
+  },
+  {
+   "set": {
+    "description": [
+     "&lt;p&gt;\r\n\tTerms &amp;amp; Conditions&lt;/p&gt;\r\n",
+     "&lt;p&gt;\r\n\tConditions générales de vente&lt;/p&gt;\r\n"
+    ],
+    "meta_title": [
+     "Terms &amp; Conditions",
+     "Conditions générales de vente"
+    ],
+    "title": [
+     "Terms &amp; Conditions",
+     "Conditions générales de vente"
+    ]
+   },
+   "where": {
+    "information_id": "2"
+   }
+  },
+  {
+   "set": {
+    "description": [
+     "&lt;p&gt;\r\n\tPrivacy Policy&lt;/p&gt;\r\n",
+     "&lt;p&gt;\r\n\tPolitique de confidentialité&lt;/p&gt;\r\n"
+    ],
+    "meta_title": [
+     "Privacy Policy",
+     "Politique de confidentialité"
+    ],
+    "title": [
+     "Privacy Policy",
+     "Politique de confidentialité"
+    ]
+   },
+   "where": {
+    "information_id": "3"
+   }
+  },
+  {
+   "set": {
+    "description": [
+     "&lt;p&gt;\r\n\tDelivery Information&lt;/p&gt;\r\n",
+     "&lt;p&gt;\r\n\tInformations de livraison&lt;/p&gt;\r\n"
+    ],
+    "meta_title": [
+     "Delivery Information",
+     "Informations de livraison"
+    ],
+    "title": [
+     "Delivery Information",
+     "Informations de livraison"
+    ]
+   },
+   "where": {
+    "information_id": "4"
+   }
+  }
+ ],
+ "length_class_description": [
+  {
+   "set": {
+    "title": [
+     "Centimeter",
+     "Centimètre"
+    ]
+   },
+   "where": {
+    "length_class_id": "1"
+   }
+  },
+  {
+   "set": {
+    "title": [
+     "Millimeter",
+     "Millimètre"
+    ]
+   },
+   "where": {
+    "length_class_id": "2"
+   }
+  },
+  {
+   "set": {
+    "title": [
+     "Inch",
+     "Pouce"
+    ],
+    "unit": [
+     "in",
+     "po"
+    ]
+   },
+   "where": {
+    "length_class_id": "3"
+   }
+  }
+ ],
+ "option_description": [
+  {
+   "set": {
+    "name": [
+     "Radio",
+     "Bouton Radio"
+    ]
+   },
+   "where": {
+    "option_id": "1"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Checkbox",
+     "Case à Cocher"
+    ]
+   },
+   "where": {
+    "option_id": "2"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Text",
+     "Texte"
+    ]
+   },
+   "where": {
+    "option_id": "4"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Textarea",
+     "Zone de Texte"
+    ]
+   },
+   "where": {
+    "option_id": "6"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "File",
+     "Fichier"
+    ]
+   },
+   "where": {
+    "option_id": "7"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Select",
+     "Sélectionner"
+    ]
+   },
+   "where": {
+    "option_id": "5"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Time",
+     "Heure"
+    ]
+   },
+   "where": {
+    "option_id": "9"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Date &amp; Time",
+     "Date &amp; Heure"
+    ]
+   },
+   "where": {
+    "option_id": "10"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Delivery Date",
+     "Date de Livraison"
+    ]
+   },
+   "where": {
+    "option_id": "12"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Size",
+     "Taille"
+    ]
+   },
+   "where": {
+    "option_id": "11"
+   }
+  }
+ ],
+ "option_value_description": [
+  {
+   "set": {
+    "name": [
+     "Large",
+     "Grand"
+    ]
+   },
+   "where": {
+    "option_id": "1",
+    "option_value_id": "43"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Small",
+     "Petit"
+    ]
+   },
+   "where": {
+    "option_id": "1",
+    "option_value_id": "32"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Checkbox 4",
+     "Case à Cocher 4"
+    ]
+   },
+   "where": {
+    "option_id": "2",
+    "option_value_id": "45"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Checkbox 3",
+     "Case à Cocher 3"
+    ]
+   },
+   "where": {
+    "option_id": "2",
+    "option_value_id": "44"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Medium",
+     "Moyen"
+    ]
+   },
+   "where": {
+    "option_id": "1",
+    "option_value_id": "31"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Yellow",
+     "Jaune"
+    ]
+   },
+   "where": {
+    "option_id": "5",
+    "option_value_id": "42"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Green",
+     "Vert"
+    ]
+   },
+   "where": {
+    "option_id": "5",
+    "option_value_id": "41"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Red",
+     "Rouge"
+    ]
+   },
+   "where": {
+    "option_id": "5",
+    "option_value_id": "39"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Blue",
+     "Bleu"
+    ]
+   },
+   "where": {
+    "option_id": "5",
+    "option_value_id": "40"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Checkbox 1",
+     "Case à Cocher 1"
+    ]
+   },
+   "where": {
+    "option_id": "2",
+    "option_value_id": "23"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Checkbox 2",
+     "Case à Cocher 2"
+    ]
+   },
+   "where": {
+    "option_id": "2",
+    "option_value_id": "24"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Large",
+     "Grand"
+    ]
+   },
+   "where": {
+    "option_id": "11",
+    "option_value_id": "48"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Medium",
+     "Moyen"
+    ]
+   },
+   "where": {
+    "option_id": "11",
+    "option_value_id": "47"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Small",
+     "Petit"
+    ]
+   },
+   "where": {
+    "option_id": "11",
+    "option_value_id": "46"
+   }
+  }
+ ],
+ "order_status": [
+  {
+   "set": {
+    "name": [
+     "Processing",
+     "En Cours de Traitement"
+    ]
+   },
+   "where": {
+    "order_status_id": "2"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Shipped",
+     "Expédié"
+    ]
+   },
+   "where": {
+    "order_status_id": "3"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Canceled",
+     "Annulé"
+    ]
+   },
+   "where": {
+    "order_status_id": "7"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Complete",
+     "Terminé"
+    ]
+   },
+   "where": {
+    "order_status_id": "5"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Denied",
+     "Refusé"
+    ]
+   },
+   "where": {
+    "order_status_id": "8"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Canceled Reversal",
+     "Annulation de Remboursement"
+    ]
+   },
+   "where": {
+    "order_status_id": "9"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Failed",
+     "Échoué"
+    ]
+   },
+   "where": {
+    "order_status_id": "10"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Refunded",
+     "Remboursé"
+    ]
+   },
+   "where": {
+    "order_status_id": "11"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Reversed",
+     "Reversé"
+    ]
+   },
+   "where": {
+    "order_status_id": "12"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Chargeback",
+     "Rétrofacturation"
+    ]
+   },
+   "where": {
+    "order_status_id": "13"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Pending",
+     "En Attente"
+    ]
+   },
+   "where": {
+    "order_status_id": "1"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Voided",
+     "Annulé"
+    ]
+   },
+   "where": {
+    "order_status_id": "16"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Processed",
+     "Traitée"
+    ]
+   },
+   "where": {
+    "order_status_id": "15"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Expired",
+     "Expiré"
+    ]
+   },
+   "where": {
+    "order_status_id": "14"
+   }
+  }
+ ],
+ "product_attribute": [
+  {
+   "set": {
+    "text": [
+     "Cardboard box, enamel pin, metal keychain",
+     "Carton, pin’s émaillé, porte-clés en métal"
+    ]
+   },
+   "where": {
+    "attribute_id": 1,
+    "product_id": 50
+   }
+  },
+  {
+   "set": {
+    "text": [
+     "15 × 15 × 15 cm",
+     "15 × 15 × 15 cm"
+    ]
+   },
+   "where": {
+    "attribute_id": 2,
+    "product_id": 50
+   }
+  },
+  {
+   "set": {
+    "text": [
+     "Sticker sheet, enamel pin, keychain",
+     "Planche d’autocollants, pin’s, porte-clés"
+    ]
+   },
+   "where": {
+    "attribute_id": 3,
+    "product_id": 50
+   }
+  },
+  {
+   "set": {
+    "text": [
+     "Cardboard box, cotton, ceramic, paper",
+     "Carton, coton, céramique, papier"
+    ]
+   },
+   "where": {
+    "attribute_id": 1,
+    "product_id": 51
+   }
+  },
+  {
+   "set": {
+    "text": [
+     "35 × 25 × 12 cm",
+     "35 × 25 × 12 cm"
+    ]
+   },
+   "where": {
+    "attribute_id": 2,
+    "product_id": 51
+   }
+  },
+  {
+   "set": {
+    "text": [
+     "Fossa Shirt, Fossa Mug, Fossa Notebook, sticker pack",
+     "T-shirt Fossa, mug Fossa, carnet Fossa, autocollants"
+    ]
+   },
+   "where": {
+    "attribute_id": 3,
+    "product_id": 51
+   }
+  },
+  {
+   "set": {
+    "text": [
+     "100% organic cotton, 180 g/m²",
+     "100 % coton bio, 180 g/m²"
+    ]
+   },
+   "where": {
+    "attribute_id": 1,
+    "product_id": 52
+   }
+  },
+  {
+   "set": {
+    "text": [
+     "Wash at 30 °C inside out",
+     "Laver à 30 °C sur l’envers"
+    ]
+   },
+   "where": {
+    "attribute_id": 4,
+    "product_id": 52
+   }
+  },
+  {
+   "set": {
+    "text": [
+     "80% cotton, 20% polyester",
+     "80 % coton, 20 % polyester"
+    ]
+   },
+   "where": {
+    "attribute_id": 1,
+    "product_id": 53
+   }
+  },
+  {
+   "set": {
+    "text": [
+     "Wash at 30 °C inside out",
+     "Laver à 30 °C sur l’envers"
+    ]
+   },
+   "where": {
+    "attribute_id": 4,
+    "product_id": 53
+   }
+  },
+  {
+   "set": {
+    "text": [
+     "Ceramic",
+     "Céramique"
+    ]
+   },
+   "where": {
+    "attribute_id": 1,
+    "product_id": 54
+   }
+  },
+  {
+   "set": {
+    "text": [
+     "330 ml",
+     "330 ml"
+    ]
+   },
+   "where": {
+    "attribute_id": 2,
+    "product_id": 54
+   }
+  },
+  {
+   "set": {
+    "text": [
+     "Dishwasher safe",
+     "Va au lave-vaisselle"
+    ]
+   },
+   "where": {
+    "attribute_id": 4,
+    "product_id": 54
+   }
+  },
+  {
+   "set": {
+    "text": [
+     "100% cotton",
+     "100 % coton"
+    ]
+   },
+   "where": {
+    "attribute_id": 1,
+    "product_id": 55
+   }
+  },
+  {
+   "set": {
+    "text": [
+     "Waterproof vinyl",
+     "Vinyle imperméable"
+    ]
+   },
+   "where": {
+    "attribute_id": 1,
+    "product_id": 56
+   }
+  },
+  {
+   "set": {
+    "text": [
+     "3 stickers",
+     "3 autocollants"
+    ]
+   },
+   "where": {
+    "attribute_id": 3,
+    "product_id": 56
+   }
+  },
+  {
+   "set": {
+    "text": [
+     "Hardcover, 100 g/m² paper",
+     "Couverture rigide, papier 100 g/m²"
+    ]
+   },
+   "where": {
+    "attribute_id": 1,
+    "product_id": 57
+   }
+  },
+  {
+   "set": {
+    "text": [
+     "A5, 160 pages",
+     "A5, 160 pages"
+    ]
+   },
+   "where": {
+    "attribute_id": 2,
+    "product_id": 57
+   }
+  }
+ ],
+ "product_description": [
+  {
+   "set": {
+    "description": [
+     "&lt;p&gt;A small black gift box with the Fossasoft moon and fossa on the lid.&lt;/p&gt;\n&lt;p&gt;Inside: a sheet of vinyl stickers, an enamel pin and a metal keychain. A small thank-you for someone who builds things.&lt;/p&gt;",
+     "&lt;p&gt;Un petit coffret cadeau noir avec la lune et le fossa de Fossasoft sur le couvercle.&lt;/p&gt;\n&lt;p&gt;Dedans : une planche d’autocollants en vinyle, un pin’s émaillé et un porte-clés en métal. Un petit merci pour celles et ceux qui construisent.&lt;/p&gt;"
+    ],
+    "meta_description": [
+     "A small black gift box with the Fossasoft moon and fossa on the lid.",
+     "Un petit coffret cadeau noir avec la lune et le fossa de Fossasoft sur le couvercle."
+    ],
+    "meta_title": [
+     "Small Fossa Box",
+     "Petit coffret Fossa"
+    ],
+    "name": [
+     "Small Fossa Box",
+     "Petit coffret Fossa"
+    ],
+    "tag": [
+     "box, gift, stickers, pin",
+     "coffret, cadeau, autocollants, pin"
+    ]
+   },
+   "where": {
+    "product_id": 50
+   }
+  },
+  {
+   "set": {
+    "description": [
+     "&lt;p&gt;The full Fossasoft set in one black box: the Fossa Shirt, the Fossa Mug, the Fossa Notebook and a sticker pack.&lt;/p&gt;\n&lt;p&gt;Choose the shirt size when you order. Buy three or more boxes and each costs less.&lt;/p&gt;",
+     "&lt;p&gt;Toute la collection Fossasoft dans un coffret noir : le T-shirt Fossa, le mug Fossa, le carnet Fossa et un lot d’autocollants.&lt;/p&gt;\n&lt;p&gt;Choisissez la taille du T-shirt à la commande. À partir de trois coffrets, chacun coûte moins cher.&lt;/p&gt;"
+    ],
+    "meta_description": [
+     "The full Fossasoft set in one black box: the Fossa Shirt, the Fossa Mug, the Fossa Notebook and a sticker pack.",
+     "Toute la collection Fossasoft dans un coffret noir : le T-shirt Fossa, le mug Fossa, le carnet Fossa et un lot d’autocollants."
+    ],
+    "meta_title": [
+     "Big Fossa Box",
+     "Grand coffret Fossa"
+    ],
+    "name": [
+     "Big Fossa Box",
+     "Grand coffret Fossa"
+    ],
+    "tag": [
+     "box, gift, shirt, mug, notebook",
+     "coffret, cadeau, t-shirt, mug, carnet"
+    ]
+   },
+   "where": {
+    "product_id": 51
+   }
+  },
+  {
+   "set": {
+    "description": [
+     "&lt;p&gt;A soft black t-shirt in heavy organic cotton, with the Fossasoft moon and fossa printed large on the chest and &quot;fossasoft&quot; under the collar.&lt;/p&gt;\n&lt;p&gt;Regular fit. Choose small, medium or large.&lt;/p&gt;",
+     "&lt;p&gt;Un T-shirt noir tout doux en coton bio épais, avec la lune et le fossa de Fossasoft imprimés en grand sur la poitrine et « fossasoft » sous le col.&lt;/p&gt;\n&lt;p&gt;Coupe classique. Tailles S, M ou L.&lt;/p&gt;"
+    ],
+    "meta_description": [
+     "A soft black t-shirt in heavy organic cotton, with the Fossasoft moon and fossa printed large on the chest and \"fossasoft\" under the collar.",
+     "Un T-shirt noir tout doux en coton bio épais, avec la lune et le fossa de Fossasoft imprimés en grand sur la poitrine et « fossasoft » sous le col."
+    ],
+    "meta_title": [
+     "Fossa Shirt",
+     "T-shirt Fossa"
+    ],
+    "name": [
+     "Fossa Shirt",
+     "T-shirt Fossa"
+    ],
+    "tag": [
+     "t-shirt, shirt, cotton",
+     "t-shirt, coton"
+    ]
+   },
+   "where": {
+    "product_id": 52
+   }
+  },
+  {
+   "set": {
+    "description": [
+     "&lt;p&gt;A warm black hoodie with a white Fossasoft moon and fossa on the chest, a front pocket and a lined hood.&lt;/p&gt;\n&lt;p&gt;On offer for a short time.&lt;/p&gt;",
+     "&lt;p&gt;Un sweat à capuche noir bien chaud, avec la lune et le fossa de Fossasoft en blanc sur la poitrine, une poche ventrale et une capuche doublée.&lt;/p&gt;\n&lt;p&gt;En promotion pour peu de temps.&lt;/p&gt;"
+    ],
+    "meta_description": [
+     "A warm black hoodie with a white Fossasoft moon and fossa on the chest, a front pocket and a lined hood.",
+     "Un sweat à capuche noir bien chaud, avec la lune et le fossa de Fossasoft en blanc sur la poitrine, une poche ventrale et une capuche doublée."
+    ],
+    "meta_title": [
+     "Fossa Hoodie",
+     "Sweat Fossa"
+    ],
+    "name": [
+     "Fossa Hoodie",
+     "Sweat Fossa"
+    ],
+    "tag": [
+     "hoodie, sweatshirt",
+     "sweat, capuche"
+    ]
+   },
+   "where": {
+    "product_id": 53
+   }
+  },
+  {
+   "set": {
+    "description": [
+     "&lt;p&gt;A matte black ceramic mug with the Fossasoft moon and fossa. Holds 330 ml of coffee for a long night of code.&lt;/p&gt;",
+     "&lt;p&gt;Un mug en céramique noir mat avec la lune et le fossa de Fossasoft. Contient 330 ml de café pour une longue nuit de code.&lt;/p&gt;"
+    ],
+    "meta_description": [
+     "A matte black ceramic mug with the Fossasoft moon and fossa. Holds 330 ml of coffee for a long night of code.",
+     "Un mug en céramique noir mat avec la lune et le fossa de Fossasoft. Contient 330 ml de café pour une longue nuit de code."
+    ],
+    "meta_title": [
+     "Fossa Mug",
+     "Mug Fossa"
+    ],
+    "name": [
+     "Fossa Mug",
+     "Mug Fossa"
+    ],
+    "tag": [
+     "mug, coffee",
+     "mug, café"
+    ]
+   },
+   "where": {
+    "product_id": 54
+   }
+  },
+  {
+   "set": {
+    "description": [
+     "&lt;p&gt;A black cotton cap with the Fossasoft moon and fossa embroidered in white. One size, with an adjustable strap.&lt;/p&gt;",
+     "&lt;p&gt;Une casquette noire en coton avec la lune et le fossa de Fossasoft brodés en blanc. Taille unique, avec une sangle réglable.&lt;/p&gt;"
+    ],
+    "meta_description": [
+     "A black cotton cap with the Fossasoft moon and fossa embroidered in white. One size, with an adjustable strap.",
+     "Une casquette noire en coton avec la lune et le fossa de Fossasoft brodés en blanc. Taille unique, avec une sangle réglable."
+    ],
+    "meta_title": [
+     "Fossa Cap",
+     "Casquette Fossa"
+    ],
+    "name": [
+     "Fossa Cap",
+     "Casquette Fossa"
+    ],
+    "tag": [
+     "cap, hat",
+     "casquette"
+    ]
+   },
+   "where": {
+    "product_id": 55
+   }
+  },
+  {
+   "set": {
+    "description": [
+     "&lt;p&gt;Three die-cut vinyl stickers: the moon and fossa, the fossa on its own and the &quot;fossasoft&quot; word mark. Made for laptops and water bottles.&lt;/p&gt;",
+     "&lt;p&gt;Trois autocollants en vinyle découpés : la lune et le fossa, le fossa seul et le logo « fossasoft ». Pour les ordinateurs portables et les gourdes.&lt;/p&gt;"
+    ],
+    "meta_description": [
+     "Three die-cut vinyl stickers: the moon and fossa, the fossa on its own and the \"fossasoft\" word mark. Made for laptops and water bottles.",
+     "Trois autocollants en vinyle découpés : la lune et le fossa, le fossa seul et le logo « fossasoft ». Pour les ordinateurs portables et les gourdes."
+    ],
+    "meta_title": [
+     "Fossa Sticker Pack",
+     "Autocollants Fossa"
+    ],
+    "name": [
+     "Fossa Sticker Pack",
+     "Autocollants Fossa"
+    ],
+    "tag": [
+     "stickers, laptop",
+     "autocollants, ordinateur"
+    ]
+   },
+   "where": {
+    "product_id": 56
+   }
+  },
+  {
+   "set": {
+    "description": [
+     "&lt;p&gt;An A5 black hardcover notebook with the Fossasoft moon and fossa pressed in white on the cover. 160 dotted pages for plans, sketches and to-do lists.&lt;/p&gt;",
+     "&lt;p&gt;Un carnet A5 noir à couverture rigide, avec la lune et le fossa de Fossasoft imprimés en blanc. 160 pages pointillées pour les projets, les croquis et les listes.&lt;/p&gt;"
+    ],
+    "meta_description": [
+     "An A5 black hardcover notebook with the Fossasoft moon and fossa pressed in white on the cover. 160 dotted pages for plans, sketches and to-do lists.",
+     "Un carnet A5 noir à couverture rigide, avec la lune et le fossa de Fossasoft imprimés en blanc. 160 pages pointillées pour les projets, les croquis et les listes."
+    ],
+    "meta_title": [
+     "Fossa Notebook",
+     "Carnet Fossa"
+    ],
+    "name": [
+     "Fossa Notebook",
+     "Carnet Fossa"
+    ],
+    "tag": [
+     "notebook, paper",
+     "carnet, papier"
+    ]
+   },
+   "where": {
+    "product_id": 57
+   }
+  }
+ ],
+ "return_action": [
+  {
+   "set": {
+    "name": [
+     "Waiting for return",
+     "En attente du retour"
+    ]
+   },
+   "where": {
+    "return_action_id": "1"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Credit Issued",
+     "Crédit émis"
+    ]
+   },
+   "where": {
+    "return_action_id": "2"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Replacement Sent",
+     "Remplacement envoyé"
+    ]
+   },
+   "where": {
+    "return_action_id": "3"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Refunded",
+     "Remboursé"
+    ]
+   },
+   "where": {
+    "return_action_id": "4"
+   }
+  }
+ ],
+ "return_reason": [
+  {
+   "set": {
+    "name": [
+     "Dead On Arrival",
+     "Défectueux à l’arrivée"
+    ]
+   },
+   "where": {
+    "return_reason_id": "1"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Received Wrong Item",
+     "Article incorrect reçu"
+    ]
+   },
+   "where": {
+    "return_reason_id": "2"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Order Error",
+     "Erreur de commande"
+    ]
+   },
+   "where": {
+    "return_reason_id": "3"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Faulty, please supply details",
+     "Défaut, veuillez fournir des détails"
+    ]
+   },
+   "where": {
+    "return_reason_id": "4"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Other, please supply details",
+     "Autre, veuillez fournir des détails"
+    ]
+   },
+   "where": {
+    "return_reason_id": "5"
+   }
+  }
+ ],
+ "return_status": [
+  {
+   "set": {
+    "name": [
+     "Pending",
+     "En attente"
+    ]
+   },
+   "where": {
+    "return_status_id": "1"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Complete",
+     "Terminé"
+    ]
+   },
+   "where": {
+    "return_status_id": "3"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Awaiting Products",
+     "En attente de produits"
+    ]
+   },
+   "where": {
+    "return_status_id": "2"
+   }
+  }
+ ],
+ "stock_status": [
+  {
+   "set": {
+    "name": [
+     "In Stock",
+     "En stock"
+    ]
+   },
+   "where": {
+    "stock_status_id": "7"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Pre-Order",
+     "Précommande"
+    ]
+   },
+   "where": {
+    "stock_status_id": "8"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Out Of Stock",
+     "En rupture de stock"
+    ]
+   },
+   "where": {
+    "stock_status_id": "5"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "2-3 Days",
+     "2-3 jours"
+    ]
+   },
+   "where": {
+    "stock_status_id": "6"
+   }
+  }
+ ],
+ "subscription_plan_description": [
+  {
+   "set": {
+    "name": [
+     "Daily",
+     "Quotidien"
+    ]
+   },
+   "where": {
+    "subscription_plan_id": "1"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Weekly",
+     "Hebdomadaire"
+    ]
+   },
+   "where": {
+    "subscription_plan_id": "2"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Monthly",
+     "Mensuel"
+    ]
+   },
+   "where": {
+    "subscription_plan_id": "3"
+   }
+  }
+ ],
+ "subscription_status": [
+  {
+   "set": {
+    "name": [
+     "Pending",
+     "En attente"
+    ]
+   },
+   "where": {
+    "subscription_status_id": "1"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Active",
+     "Actif"
+    ]
+   },
+   "where": {
+    "subscription_status_id": "2"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Expired",
+     "Expiré"
+    ]
+   },
+   "where": {
+    "subscription_status_id": "3"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Suspended",
+     "Suspendu"
+    ]
+   },
+   "where": {
+    "subscription_status_id": "4"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Cancelled",
+     "Annulé"
+    ]
+   },
+   "where": {
+    "subscription_status_id": "5"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Failed",
+     "Échoué"
+    ]
+   },
+   "where": {
+    "subscription_status_id": "6"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Denied",
+     "Refusé"
+    ]
+   },
+   "where": {
+    "subscription_status_id": "7"
+   }
+  }
+ ],
+ "weight_class_description": [
+  {
+   "set": {
+    "title": [
+     "Kilogram",
+     "Kilogramme"
+    ]
+   },
+   "where": {
+    "weight_class_id": "1"
+   }
+  },
+  {
+   "set": {
+    "title": [
+     "Gram",
+     "Gramme"
+    ]
+   },
+   "where": {
+    "weight_class_id": "2"
+   }
+  },
+  {
+   "set": {
+    "title": [
+     "Pound ",
+     "Livre"
+    ]
+   },
+   "where": {
+    "weight_class_id": "3"
+   }
+  },
+  {
+   "set": {
+    "title": [
+     "Ounce",
+     "Once"
+    ]
+   },
+   "where": {
+    "weight_class_id": "4"
+   }
+  }
+ ],
+ "zone_description": [
+  {
+   "set": {
+    "name": [
+     "Antwerpen",
+     "Anvers"
+    ]
+   },
+   "where": {
+    "zone_id": "344"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Brabant Wallon",
+     "Brabant wallon"
+    ]
+   },
+   "where": {
+    "zone_id": "345"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Limburg",
+     "Limbourg"
+    ]
+   },
+   "where": {
+    "zone_id": "348"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Oost-Vlaanderen",
+     "Flandre-Orientale"
+    ]
+   },
+   "where": {
+    "zone_id": "351"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Vlaams Brabant",
+     "Brabant flamand"
+    ]
+   },
+   "where": {
+    "zone_id": "352"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "West-Vlaanderen",
+     "Flandre-Occidentale"
+    ]
+   },
+   "where": {
+    "zone_id": "353"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "British Columbia",
+     "Colombie-Britannique"
+    ]
+   },
+   "where": {
+    "zone_id": "603"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "New Brunswick",
+     "Nouveau-Brunswick"
+    ]
+   },
+   "where": {
+    "zone_id": "605"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Newfoundland and Labrador",
+     "Terre-Neuve-et-Labrador"
+    ]
+   },
+   "where": {
+    "zone_id": "606"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Northwest Territories",
+     "Territoires du Nord-Ouest"
+    ]
+   },
+   "where": {
+    "zone_id": "607"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Nova Scotia",
+     "Nouvelle-Écosse"
+    ]
+   },
+   "where": {
+    "zone_id": "608"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Prince Edward Island",
+     "Île-du-Prince-Édouard"
+    ]
+   },
+   "where": {
+    "zone_id": "611"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Yukon Territory",
+     "Yukon"
+    ]
+   },
+   "where": {
+    "zone_id": "614"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Alpes de Haute Provence",
+     "Alpes-de-Haute-Provence"
+    ]
+   },
+   "where": {
+    "zone_id": "1117"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Alpes Maritimes",
+     "Alpes-Maritimes"
+    ]
+   },
+   "where": {
+    "zone_id": "1119"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Bouches du Rh&ocirc;ne",
+     "Bouches-du-Rhône"
+    ]
+   },
+   "where": {
+    "zone_id": "1126"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Charente Maritime",
+     "Charente-Maritime"
+    ]
+   },
+   "where": {
+    "zone_id": "1130"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Corse du Sud",
+     "Corse-du-Sud"
+    ]
+   },
+   "where": {
+    "zone_id": "1133"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Haute Corse",
+     "Haute-Corse"
+    ]
+   },
+   "where": {
+    "zone_id": "1134"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "C&ocirc;te d&#039;or",
+     "Côte-d’Or"
+    ]
+   },
+   "where": {
+    "zone_id": "1135"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "C&ocirc;tes d&#039;Armor",
+     "Côtes-d’Armor"
+    ]
+   },
+   "where": {
+    "zone_id": "1136"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Eure et Loir",
+     "Eure-et-Loir"
+    ]
+   },
+   "where": {
+    "zone_id": "1142"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Haute Garonne",
+     "Haute-Garonne"
+    ]
+   },
+   "where": {
+    "zone_id": "1145"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Ille et Vilaine",
+     "Ille-et-Vilaine"
+    ]
+   },
+   "where": {
+    "zone_id": "1149"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Indre et Loire",
+     "Indre-et-Loire"
+    ]
+   },
+   "where": {
+    "zone_id": "1151"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Is&eacute;re",
+     "Isère"
+    ]
+   },
+   "where": {
+    "zone_id": "1152"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Loir et Cher",
+     "Loir-et-Cher"
+    ]
+   },
+   "where": {
+    "zone_id": "1155"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Haute Loire",
+     "Haute-Loire"
+    ]
+   },
+   "where": {
+    "zone_id": "1157"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Loire Atlantique",
+     "Loire-Atlantique"
+    ]
+   },
+   "where": {
+    "zone_id": "1158"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Lot et Garonne",
+     "Lot-et-Garonne"
+    ]
+   },
+   "where": {
+    "zone_id": "1161"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Maine et Loire",
+     "Maine-et-Loire"
+    ]
+   },
+   "where": {
+    "zone_id": "1163"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Haute Marne",
+     "Haute-Marne"
+    ]
+   },
+   "where": {
+    "zone_id": "1166"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Meurthe et Moselle",
+     "Meurthe-et-Moselle"
+    ]
+   },
+   "where": {
+    "zone_id": "1168"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Pas de Calais",
+     "Pas-de-Calais"
+    ]
+   },
+   "where": {
+    "zone_id": "1176"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Puy de D&ocirc;me",
+     "Puy-de-Dôme"
+    ]
+   },
+   "where": {
+    "zone_id": "1177"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Pyr&eacute;n&eacute;es Atlantiques",
+     "Pyrénées-Atlantiques"
+    ]
+   },
+   "where": {
+    "zone_id": "1178"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Hautes Pyr&eacute;n&eacute;es",
+     "Hautes-Pyrénées"
+    ]
+   },
+   "where": {
+    "zone_id": "1179"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Pyr&eacute;n&eacute;es Orientales",
+     "Pyrénées-Orientales"
+    ]
+   },
+   "where": {
+    "zone_id": "1180"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Bas Rhin",
+     "Bas-Rhin"
+    ]
+   },
+   "where": {
+    "zone_id": "1181"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Haut Rhin",
+     "Haut-Rhin"
+    ]
+   },
+   "where": {
+    "zone_id": "1182"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Haute Sa&ocirc;ne",
+     "Haute-Saône"
+    ]
+   },
+   "where": {
+    "zone_id": "1184"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Sa&ocirc;ne et Loire",
+     "Saône-et-Loire"
+    ]
+   },
+   "where": {
+    "zone_id": "1185"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Haute Savoie",
+     "Haute-Savoie"
+    ]
+   },
+   "where": {
+    "zone_id": "1188"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Seine Maritime",
+     "Seine-Maritime"
+    ]
+   },
+   "where": {
+    "zone_id": "1190"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Seine et Marne",
+     "Seine-et-Marne"
+    ]
+   },
+   "where": {
+    "zone_id": "1191"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Deux S&egrave;vres",
+     "Deux-Sèvres"
+    ]
+   },
+   "where": {
+    "zone_id": "1193"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Tarn et Garonne",
+     "Tarn-et-Garonne"
+    ]
+   },
+   "where": {
+    "zone_id": "1196"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Haute Vienne",
+     "Haute-Vienne"
+    ]
+   },
+   "where": {
+    "zone_id": "1201"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Hauts de Seine",
+     "Hauts-de-Seine"
+    ]
+   },
+   "where": {
+    "zone_id": "1206"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Seine St-Denis",
+     "Seine-Saint-Denis"
+    ]
+   },
+   "where": {
+    "zone_id": "1207"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Val de Marne",
+     "Val-de-Marne"
+    ]
+   },
+   "where": {
+    "zone_id": "1208"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Val d'Oise",
+     "Val-d’Oise"
+    ]
+   },
+   "where": {
+    "zone_id": "1209"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Attica",
+     "Attique"
+    ]
+   },
+   "where": {
+    "zone_id": "1280"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Central Greece",
+     "Grèce-Centrale"
+    ]
+   },
+   "where": {
+    "zone_id": "1281"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Central Macedonia",
+     "Macédoine-Centrale"
+    ]
+   },
+   "where": {
+    "zone_id": "1282"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Crete",
+     "Crète"
+    ]
+   },
+   "where": {
+    "zone_id": "1283"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "East Macedonia and Thrace",
+     "Macédoine-Orientale-et-Thrace"
+    ]
+   },
+   "where": {
+    "zone_id": "1284"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Epirus",
+     "Épire"
+    ]
+   },
+   "where": {
+    "zone_id": "1285"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Ionian Islands",
+     "Îles Ioniennes"
+    ]
+   },
+   "where": {
+    "zone_id": "1286"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "North Aegean",
+     "Égée-Septentrionale"
+    ]
+   },
+   "where": {
+    "zone_id": "1287"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Peloponnesos",
+     "Péloponnèse"
+    ]
+   },
+   "where": {
+    "zone_id": "1288"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "South Aegean",
+     "Égée-Méridionale"
+    ]
+   },
+   "where": {
+    "zone_id": "1289"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Thessaly",
+     "Thessalie"
+    ]
+   },
+   "where": {
+    "zone_id": "1290"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "West Greece",
+     "Grèce-Occidentale"
+    ]
+   },
+   "where": {
+    "zone_id": "1291"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "West Macedonia",
+     "Macédoine-Occidentale"
+    ]
+   },
+   "where": {
+    "zone_id": "1292"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Aargau",
+     "Argovie"
+    ]
+   },
+   "where": {
+    "zone_id": "3095"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Appenzell Ausserrhoden",
+     "Appenzell Rhodes-Extérieures"
+    ]
+   },
+   "where": {
+    "zone_id": "3096"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Appenzell Innerrhoden",
+     "Appenzell Rhodes-Intérieures"
+    ]
+   },
+   "where": {
+    "zone_id": "3097"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Basel-Stadt",
+     "Bâle-Ville"
+    ]
+   },
+   "where": {
+    "zone_id": "3098"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Basel-Landschaft",
+     "Bâle-Campagne"
+    ]
+   },
+   "where": {
+    "zone_id": "3099"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Bern",
+     "Berne"
+    ]
+   },
+   "where": {
+    "zone_id": "3100"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Glarus",
+     "Glaris"
+    ]
+   },
+   "where": {
+    "zone_id": "3103"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Graubünden",
+     "Grisons"
+    ]
+   },
+   "where": {
+    "zone_id": "3104"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Luzern",
+     "Lucerne"
+    ]
+   },
+   "where": {
+    "zone_id": "3106"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "St. Gallen",
+     "Saint-Gall"
+    ]
+   },
+   "where": {
+    "zone_id": "3110"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Schaffhausen",
+     "Schaffhouse"
+    ]
+   },
+   "where": {
+    "zone_id": "3111"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Solothurn",
+     "Soleure"
+    ]
+   },
+   "where": {
+    "zone_id": "3113"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Thurgau",
+     "Thurgovie"
+    ]
+   },
+   "where": {
+    "zone_id": "3114"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Ticino",
+     "Tessin"
+    ]
+   },
+   "where": {
+    "zone_id": "3115"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Zug",
+     "Zoug"
+    ]
+   },
+   "where": {
+    "zone_id": "3119"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Zürich",
+     "Zurich"
+    ]
+   },
+   "where": {
+    "zone_id": "3120"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Brussels-Capital Region",
+     "Région de Bruxelles-Capitale"
+    ]
+   },
+   "where": {
+    "zone_id": "3970"
+   }
+  },
+  {
+   "set": {
+    "name": [
+     "Mount Athos",
+     "Mont Athos"
+    ]
+   },
+   "where": {
+    "zone_id": "4441"
+   }
+  }
+ ]
+}

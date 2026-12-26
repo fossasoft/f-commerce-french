@@ -1,0 +1,157 @@
+<?php
+// En-tête
+$_['heading_title']                 = 'SEO';
+
+// Texte
+$_['text_success']                  = 'Succès : vous avez modifié les paramètres SEO !';
+$_['text_edit']                     = 'Paramètres SEO';
+$_['text_pages']                    = 'Pages';
+$_['text_redirects']                = 'Redirections';
+$_['text_check']                    = 'Sur ce serveur';
+$_['text_checking']                 = 'Essai des fichiers de la boutique...';
+$_['text_url_on']                   = 'Les adresses simples sont activées et fonctionnent.';
+$_['text_url_broken']               = 'Les adresses simples sont activées, mais ce serveur ne les envoie pas à la boutique. Sur Apache, renommez .htaccess.txt en .htaccess. Sur nginx, ajoutez les règles du guide d’installation.';
+$_['text_url_ready']                = 'Ce serveur est prêt pour des adresses simples, comme /product/chaussures-rouges.';
+$_['text_url_off']                  = 'Les adresses simples sont désactivées, et ce serveur ne les envoie pas encore à la boutique. Sur Apache, renommez .htaccess.txt en .htaccess. Sur nginx, ajoutez les règles du guide d’installation.';
+$_['text_url_help']                 = 'L’aspect des adresses des pages. Les mots eux-mêmes sont dans la liste Pages et dans Conception > URL SEO.';
+$_['text_business_help']            = 'Les moteurs de recherche les lisent comme données structurées. Remplissez ce qui est vrai pour votre boutique et laissez le reste vide.';
+$_['text_delivery_help']            = 'Affiché à côté de vos produits dans Google et communiqué aux assistants IA. Cela doit correspondre à ce que votre boutique facture.';
+$_['text_file_help']                = 'La boutique écrit ces fichiers à la demande : ils sont donc toujours à jour.';
+$_['text_ai_help']                  = 'Ce que des assistants IA comme ChatGPT, Claude et Perplexity peuvent lire.';
+$_['text_engine_help']              = 'Pour prouver que la boutique est à vous, collez le code ou la balise meta entière que chaque service vous donne.';
+$_['text_bot_search']               = 'réponses et liens';
+$_['text_bot_training']             = 'entraînement';
+$_['text_return_mail']              = 'Par la poste ou par transporteur';
+$_['text_return_store']             = 'En magasin';
+$_['text_return_kiosk']             = 'Dans un point relais';
+$_['text_return_free']              = 'Gratuit pour le client';
+$_['text_return_customer']          = 'Le client paie le retour';
+$_['text_type_onlinestore']         = 'Boutique en ligne';
+$_['text_type_store']               = 'Magasin avec une adresse';
+$_['text_type_electronicsstore']    = 'Magasin d’électronique';
+$_['text_type_computerstore']       = 'Magasin d’informatique';
+$_['text_type_clothingstore']       = 'Magasin de vêtements';
+$_['text_type_shoestore']           = 'Magasin de chaussures';
+$_['text_type_jewelrystore']        = 'Bijouterie';
+$_['text_type_furniturestore']      = 'Magasin de meubles';
+$_['text_type_homegoodsstore']      = 'Magasin d’articles pour la maison';
+$_['text_type_hardwarestore']       = 'Quincaillerie';
+$_['text_type_gardenstore']         = 'Jardinerie';
+$_['text_type_grocerystore']        = 'Épicerie';
+$_['text_type_liquorstore']         = 'Magasin de vins et spiritueux';
+$_['text_type_pharmacy']            = 'Pharmacie';
+$_['text_type_healthandbeautybusiness'] = 'Santé et beauté';
+$_['text_type_petstore']            = 'Animalerie';
+$_['text_type_toystore']            = 'Magasin de jouets';
+$_['text_type_bookstore']           = 'Librairie';
+$_['text_type_sportinggoodsstore']  = 'Magasin de sport';
+$_['text_type_bikestore']           = 'Magasin de vélos';
+$_['text_type_autopartsstore']      = 'Magasin de pièces auto';
+$_['text_type_officeequipmentstore'] = 'Magasin de fournitures de bureau';
+$_['text_type_mobilephonestore']    = 'Magasin de téléphones mobiles';
+$_['text_type_florist']             = 'Fleuriste';
+$_['text_type_organization']        = 'Autre organisation';
+
+// Onglet
+$_['tab_url']                       = 'Adresses';
+$_['tab_title']                     = 'Titres et partage';
+$_['tab_business']                  = 'Entreprise';
+$_['tab_delivery']                  = 'Livraison et retours';
+$_['tab_file']                      = 'Sitemap et robots';
+$_['tab_ai']                        = 'Assistants IA';
+$_['tab_engine']                    = 'Moteurs de recherche';
+
+// Champ
+$_['entry_store']                   = 'Magasin';
+$_['entry_url_test']                = 'Adresses simples';
+$_['entry_language_hide']           = 'Langue par défaut raccourcie';
+$_['entry_product_short']           = 'Une seule adresse par produit';
+$_['entry_redirect']                = 'Rediriger les anciennes adresses';
+$_['entry_auto_url']                = 'Écrire les adresses manquantes';
+$_['entry_not_found_log']           = 'Retenir les pages introuvables';
+$_['entry_title_suffix']            = 'Nom de la boutique dans les titres';
+$_['entry_title_separator']         = 'Séparateur des titres';
+$_['entry_noindex_filter']          = 'Masquer les listes filtrées';
+$_['entry_image']                   = 'Image de partage';
+$_['entry_twitter']                 = 'Compte X (Twitter)';
+$_['entry_schema']                  = 'Données structurées';
+$_['entry_schema_faq']              = 'Questions et réponses';
+$_['entry_type']                    = 'Type de boutique';
+$_['entry_legal_name']              = 'Raison sociale';
+$_['entry_vat_id']                  = 'Numéro de TVA';
+$_['entry_street']                  = 'Rue et numéro';
+$_['entry_city']                    = 'Ville';
+$_['entry_region']                  = 'Région';
+$_['entry_postcode']                = 'Code postal';
+$_['entry_country']                 = 'Code du pays';
+$_['entry_latitude']                = 'Latitude';
+$_['entry_longitude']               = 'Longitude';
+$_['entry_hours']                   = 'Horaires d’ouverture';
+$_['entry_price_range']             = 'Gamme de prix';
+$_['entry_profiles']                = 'Profils';
+$_['entry_shipping_status']         = 'Afficher la livraison';
+$_['entry_shipping_countries']      = 'Pays';
+$_['entry_shipping_rate']           = 'Frais de livraison';
+$_['entry_shipping_free']           = 'Gratuite à partir de';
+$_['entry_handling_min']            = 'Jours de préparation, minimum';
+$_['entry_handling_max']            = 'Jours de préparation, maximum';
+$_['entry_transit_min']             = 'Jours de livraison, minimum';
+$_['entry_transit_max']             = 'Jours de livraison, maximum';
+$_['entry_return_status']           = 'Afficher les retours';
+$_['entry_return_days']             = 'Jours pour retourner';
+$_['entry_return_method']           = 'Comment';
+$_['entry_return_fees']             = 'Coût';
+$_['entry_sitemap']                 = 'sitemap.xml';
+$_['entry_sitemap_product']         = 'Produits';
+$_['entry_sitemap_category']        = 'Catégories';
+$_['entry_sitemap_manufacturer']    = 'Marques';
+$_['entry_sitemap_information']     = 'Pages d’information';
+$_['entry_sitemap_article']         = 'Articles du blog';
+$_['entry_sitemap_image']           = 'Images';
+$_['entry_robots']                  = 'Lignes pour robots.txt';
+$_['entry_llms']                    = 'llms.txt';
+$_['entry_llms_full']               = 'llms-full.txt';
+$_['entry_markdown']                = 'Pages en texte';
+$_['entry_llms_intro']              = 'À propos de la boutique';
+$_['entry_bots']                    = 'Tenir à l’écart';
+$_['entry_google']                  = 'Google Search Console';
+$_['entry_bing']                    = 'Bing Webmaster Tools';
+$_['entry_yandex']                  = 'Yandex Webmaster';
+$_['entry_pinterest']               = 'Pinterest';
+$_['entry_facebook']                = 'Domaine Meta (Facebook)';
+$_['entry_indexnow']                = 'IndexNow';
+
+// Bouton
+$_['button_url']                    = 'Activer les adresses simples';
+
+// Aide
+$_['help_url_test']                 = 'S’active et se désactive dans Système > Paramètres > Serveur. La vérification ci-dessus vous dit si ce serveur peut les utiliser.';
+$_['help_language_hide']            = 'Les pages dans la langue par défaut de la boutique n’ont pas la langue dans leur adresse : /product/chaussures-rouges au lieu de /fr-fr/product/chaussures-rouges. Les autres langues gardent la leur.';
+$_['help_product_short']            = 'Les liens vers un produit omettent la catégorie ou la liste d’où vient le visiteur : les moteurs de recherche voient ainsi une page et non plusieurs.';
+$_['help_redirect']                 = 'Les adresses longues, anciennes ou modifiées mènent les visiteurs à l’adresse actuelle avec une 301.';
+$_['help_auto_url']                 = 'Quand vous enregistrez un produit, une catégorie, une marque, une page ou un article sans adresse, la boutique en crée une d’après son nom. Les lettres accentuées deviennent de simples lettres.';
+$_['help_not_found_log']            = 'Affiche dans Redirections > Pages introuvables les pages que des visiteurs ont demandées sans les trouver.';
+$_['help_title_suffix']             = 'Ajoute le nom de la boutique après le titre de chaque page.';
+$_['help_noindex_filter']           = 'Les moteurs de recherche ignorent les listes qu’un visiteur a triées, filtrées ou cherchées. Les listes normales restent.';
+$_['help_image']                    = 'Pour les pages sans image à elles, quand quelqu’un les partage. 1200 x 630 convient le mieux.';
+$_['help_schema']                   = 'Informe les moteurs de recherche sur les produits, les prix, le stock, les avis, le fil d’Ariane, les articles et la boutique.';
+$_['help_schema_faq']               = 'Les titres qui se terminent par un point d’interrogation, avec le texte en dessous, deviennent des questions et réponses.';
+$_['help_country']                  = 'Deux lettres, par exemple FR.';
+$_['help_hours']                    = 'Une ligne pour chacun, par exemple Mo-Fr 09:00-17:00 (jours en anglais). Seulement pour les magasins avec une adresse.';
+$_['help_profiles']                 = 'Les adresses des pages de la boutique sur les réseaux sociaux, une par ligne.';
+$_['help_shipping_countries']       = 'Deux lettres pour chacun, séparées par des virgules.';
+$_['help_shipping_free']            = 'Les commandes à partir de ce montant sont livrées gratuitement. Laissez vide si ce n’est jamais le cas.';
+$_['help_return_days']              = '0 si vous n’acceptez pas les retours.';
+$_['help_robots']                   = 'Ajouté à la fin de robots.txt.';
+$_['help_llms']                     = 'Un court guide de la boutique : livraison, retours, catégories, produits avec prix, et pages.';
+$_['help_llms_full']                = 'Le même, avec les textes complets.';
+$_['help_markdown']                 = 'Chaque page aussi en texte brut (Markdown), à son adresse avec .md à la fin. Écrivez votre propre texte pour les assistants dans SEO > Pages.';
+$_['help_llms_intro']               = 'Une ou deux phrases : ce que vous vendez, à qui et où. Vide : la description de la page d’accueil.';
+$_['help_bots']                     = 'robots.txt demande aux services cochés de rester à l’écart. Une boutique qui écarte les « réponses et liens » n’apparaîtra pas dans ces assistants.';
+$_['help_indexnow']                 = 'Informe aussitôt Bing et d’autres moteurs de recherche des pages nouvelles et modifiées. Il leur envoie les adresses de ces pages.';
+
+// Erreur
+$_['error_permission']              = 'Attention : vous n’avez pas l’autorisation de modifier les paramètres SEO !';
+$_['error_warning']                 = 'Attention : vérifiez bien le formulaire, il contient des erreurs !';
+$_['error_country']                 = 'Utilisez deux lettres pour un pays, par exemple FR !';
+$_['error_countries']               = 'Indiquez au moins un pays !';
