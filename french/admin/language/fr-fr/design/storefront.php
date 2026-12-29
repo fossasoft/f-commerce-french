@@ -75,3 +75,14 @@ $_['help_badge_cod']         = 'Sur les produits à ce prix ou plus, taxes compr
 $_['error_permission']       = 'Attention : vous n’avez pas l’autorisation de modifier les réglages de la vitrine !';
 $_['error_warning']          = 'Attention : vérifiez bien le formulaire, il contient des erreurs !';
 $_['error_amount']           = 'Saisissez le montant !';
+
+// 3.7.0
+$_['text_guarantee_full'] = 'La notice entière';
+$_['text_guarantee_small'] = 'Une ligne qui ouvre la notice, comme sur la page du produit';
+$_['tab_checkout'] = 'Commande';
+$_['entry_checkout_guarantee'] = 'Notice de l’UE sur la garantie';
+$_['entry_method_image'] = '%s : image';
+$_['entry_method_text'] = '%s : texte';
+$_['help_checkout_guarantee'] = 'La notice officielle de l’UE sur les deux ans de garantie légale, avant le bouton de commande. La notice entière est le choix le plus sûr. Elle s’active dans Système > Fonctionnalités.';
+$_['help_method_image'] = 'Une petite image carrée à côté du nom, par exemple 100 × 100. Sans image, seul le nom s’affiche.';
+$_['help_method_text'] = 'Un court texte pour le client, par exemple « Livraison en 1 à 3 jours ». Il peut rester vide.';
