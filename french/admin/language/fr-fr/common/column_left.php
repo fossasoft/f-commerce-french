@@ -40,6 +40,7 @@ $_['text_information']         = 'Informations';
 $_['text_installer']           = 'Installateur';
 $_['text_language']            = 'Langues';
 $_['text_language_editor']     = 'Éditeur de Langue';
+$_['text_emails'] = 'E-mails';
 $_['text_layout']              = 'Dispositions';
 $_['text_length_class']        = 'Classes de Longueur';
 $_['text_localisation']        = 'Localisation';
