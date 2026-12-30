@@ -86,3 +86,12 @@ $_['error_github_private'] = 'GitHub ne trouve pas ce dépôt, ou il n’a pas d
 $_['error_github_no_access'] = 'Le compte GitHub connecté ne trouve pas ce dépôt, ou il n’a pas de version publiée. Vérifiez que la connexion peut lire ce dépôt.';
 $_['error_github_ended'] = 'GitHub n’accepte plus la connexion. Vérifiez-la sous Dépôts privés.';
 $_['error_github_limit'] = 'GitHub n’accepte plus de requêtes de ce serveur pour le moment. Réessayez dans une heure ou connectez GitHub.';
+
+// Compatibility
+$_['text_compatible'] = 'Fonctionne avec';
+$_['text_compatible_min'] = 'Nécessite f-commerce %s ou plus récent';
+$_['text_compatible_tested'] = 'Testé jusqu’à f-commerce %s';
+$_['text_compatible_old'] = 'La boutique a une version principale plus récente. Vérifiez les pages où l’extension intervient et cherchez une mise à jour de celle-ci.';
+$_['text_compatible_unknown'] = 'L’extension n’indique pas avec quelles versions de f-commerce elle a été testée.';
+$_['text_update_needs'] = 'La version %s est sortie, mais elle nécessite f-commerce %s ou plus récent. Mettez d’abord la boutique à jour.';
+$_['error_needs'] = 'Ce paquet nécessite f-commerce %s ou plus récent. La boutique a la version %s. Mettez-la d’abord à jour.';

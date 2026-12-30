@@ -5,6 +5,7 @@ $_['text_core'] = 'Cœur de f-commerce';
 $_['text_installed'] = 'Version installée';
 $_['button_check'] = 'Vérifier maintenant';
 $_['text_available'] = 'La version %s est disponible';
+$_['text_untested'] = 'Ces extensions n’indiquent pas avoir été testées avec f-commerce %s : %s. Cherchez d’abord des versions plus récentes, ou essayez la mise à jour sur une copie de la boutique.';
 $_['text_latest'] = 'Vous avez la dernière version (%s)';
 $_['text_verified'] = 'Signée, somme de contrôle publiée';
 $_['text_unverified'] = 'Non signée ou sans somme de contrôle : installation impossible';

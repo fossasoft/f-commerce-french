@@ -47,6 +47,7 @@ $_['error_other']            = 'Le paquet contient aussi %s autres extensions in
 $_['text_github'] = 'Ajouter depuis GitHub';
 $_['text_check'] = 'Rechercher des mises à jour';
 $_['text_update'] = 'Mettre à jour en %s';
+$_['text_update_needs'] = 'La version %s est sortie, mais elle nécessite f-commerce %s ou plus récent. Mettez d’abord la boutique à jour.';
 $_['text_no_updates'] = 'Aucune version plus récente.';
 $_['text_release_notes'] = 'Notes de version';
 $_['text_confirm_update'] = 'Mettre à jour ce thème ? Ses fichiers sont d’abord sauvegardés et ses réglages conservés.';
