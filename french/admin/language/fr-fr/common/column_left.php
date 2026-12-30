@@ -110,3 +110,5 @@ $_['text_payment_exception'] = 'Paiements à examiner';
 
 $_['text_record_lists'] = 'Listes';
 $_['text_safety_contact'] = 'Contacts de sécurité';
+
+$_['text_stock_alerts'] = 'Alertes de stock';

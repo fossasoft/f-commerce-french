@@ -14,3 +14,5 @@ $_['error_stock']            = 'Attention : Les produits marqués avec *** ne s
 $_['error_minimum']          = 'Attention : Le montant minimum de commande pour %s est de %s !';
 $_['error_affiliate']        = 'Attention : Les détails de l\'affilié sont requis !';
 $_['error_call']             = 'Appel API introuvable';
+
+$_['error_order_records'] = 'Cette commande a des colis ou des remboursements. Changez son état dans l’historique.';

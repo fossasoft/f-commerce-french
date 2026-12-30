@@ -147,3 +147,10 @@ $_['error_condition'] = 'Un {if ...} n’a pas de {/if}, ou l’inverse.';
 $_['error_preview'] = 'Attention : l’aperçu n’a pas pu être créé. La raison est dans le journal d’erreurs.';
 $_['error_engine'] = 'Attention : les e-mails sont désactivés. Choisissez d’abord un serveur dans Système > Paramètres > Mail !';
 $_['error_test'] = 'Attention : l’e-mail de test n’a pas été envoyé. La raison est dans le journal d’erreurs.';
+
+$_['mail_admin_shipment'] = 'Suivi d’un colis';
+$_['help_admin_shipment'] = 'Quand vous informez un client d’un colis.';
+$_['mail_catalog_back_stock'] = 'De nouveau en stock';
+$_['help_catalog_back_stock'] = 'Quand le produit demandé par un visiteur est de nouveau disponible.';
+$_['mail_catalog_low_stock'] = 'Stock faible';
+$_['help_catalog_low_stock'] = 'Une liste quand des produits ou des options s’épuisent.';

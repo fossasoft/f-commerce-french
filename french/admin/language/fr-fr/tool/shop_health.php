@@ -52,3 +52,5 @@ $_['button_features'] = 'Fonctionnalités';
 $_['button_legal'] = 'Droit de l’UE';
 $_['button_safety'] = 'Ajouter les informations de sécurité';
 $_['button_contents'] = 'Ajouter le contenu';
+
+$_['text_low_stock_count'] = 'Produits en stock faible : %s';

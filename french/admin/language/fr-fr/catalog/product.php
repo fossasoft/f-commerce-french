@@ -253,3 +253,6 @@ $_['text_price_sale'] = 'Pendant la promotion, les clients voient %s comme ancie
 $_['text_price_no_sale'] = 'La boutique ne présente pas ce prix comme une promotion, car le produit coûtait %s au cours des 30 jours précédents.';
 $_['text_price_unknown'] = 'La boutique ne sait pas combien ce produit coûtait avant la promotion. Les clients voient le prix normal comme ancien prix : vérifiez que vous l’avez vraiment vendu à ce prix.';
 $_['help_price_history'] = 'Ce que payait le groupe de clients par défaut. La boutique garde chaque prix pendant deux ans et l’utilise pour l’ancien prix en promotion.';
+
+$_['text_low_stock'] = 'Stock faible';
+$_['entry_low_threshold'] = 'Seuil de stock faible (0 pour celui de la boutique)';

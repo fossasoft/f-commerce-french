@@ -54,3 +54,6 @@ $_['column_action']              = 'Action';
 
 // Erreur
 $_['error_reorder']              = 'Le produit que vous voulez commander de nouveau pose problème. Consultez les messages d’erreur ci-dessous.';
+
+$_['text_shipments'] = 'Colis';
+$_['text_track'] = 'Suivre le colis';

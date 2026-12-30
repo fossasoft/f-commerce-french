@@ -191,3 +191,10 @@ $_['button_settings']          = 'Paramètres';
 $_['error_permission']         = 'Attention : vous n’avez pas l’autorisation de modifier les fonctionnalités !';
 $_['error_feature']            = 'Attention : cette fonctionnalité n’existe pas !';
 $_['error_failed']             = 'Attention : ce n’est pas enregistré. Vérifiez votre connexion et réessayez !';
+
+$_['feature_shipment'] = 'Colis dans le compte du client';
+$_['help_shipment'] = 'Affiche le transporteur et le suivi pour chaque commande.';
+$_['feature_low_stock'] = 'E-mail de stock faible';
+$_['help_low_stock'] = 'Envoie un e-mail quand des produits ou des options s’épuisent.';
+$_['feature_back_stock'] = 'E-mail de retour en stock';
+$_['help_back_stock'] = 'Les visiteurs demandent un e-mail pour le retour d’un produit.';
