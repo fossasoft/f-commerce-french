@@ -44,5 +44,6 @@ $_['button_clear_all']     = 'Vider la liste';
 $_['error_permission']     = 'Attention : vous n’avez pas l’autorisation de modifier les redirections !';
 $_['error_source']         = 'Indiquez l’ancienne adresse, par exemple /ancienne-page !';
 $_['error_target']         = 'Indiquez une autre adresse de cette boutique, ou une adresse complète avec https:// !';
+$_['error_circle']                      = 'Cela tourne en rond : une autre redirection ramène les visiteurs à l’ancienne adresse !';
 $_['error_file']           = 'Choisissez un fichier CSV !';
 $_['error_line']           = 'Ligne %s : %s';
